@@ -17,6 +17,7 @@
 		--border: #242d3d;
 	}
 	* { margin: 0; padding: 0; box-sizing: border-box; }
+	html { scroll-behavior: smooth; scroll-padding-top: 64px; }
 	body {
 		background: var(--bg);
 		color: var(--text);
@@ -24,6 +25,48 @@
 		line-height: 1.6;
 	}
 	.container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+
+	/* NAV */
+	.nav {
+		position: fixed;
+		top: 0; left: 0; right: 0;
+		z-index: 100;
+		background: rgba(11, 14, 19, .82);
+		backdrop-filter: blur(10px);
+		-webkit-backdrop-filter: blur(10px);
+		border-bottom: 1px solid var(--border);
+	}
+	.nav-inner {
+		max-width: 1000px;
+		margin: 0 auto;
+		padding: 0 20px;
+		height: 56px;
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 12px;
+	}
+	.nav-brand {
+		color: var(--text);
+		font-weight: 800;
+		font-size: 16px;
+		text-decoration: none;
+		letter-spacing: -.3px;
+		white-space: nowrap;
+	}
+	.nav-brand .c { color: var(--cyan); }
+	.nav-links { display: flex; gap: 4px; flex-wrap: wrap; }
+	.nav-links a {
+		color: var(--muted);
+		text-decoration: none;
+		font-size: 13.5px;
+		font-weight: 600;
+		padding: 6px 12px;
+		border-radius: 8px;
+		transition: color .15s, background .15s;
+		white-space: nowrap;
+	}
+	.nav-links a:hover { color: var(--cyan); background: rgba(0,229,255,.08); }
 
 	/* HERO */
 	.hero {
@@ -159,7 +202,19 @@
 </head>
 <body>
 
-<div class="hero">
+<nav class="nav">
+	<div class="nav-inner">
+		<a class="nav-brand" href="#top">artomrek<span class="c">.mesh</span></a>
+		<div class="nav-links">
+			<a href="#works">Работы</a>
+			<a href="#pricing">Цены</a>
+			<a href="#process">Как заказать</a>
+			<a href="#contact">Контакты</a>
+		</div>
+	</div>
+</nav>
+
+<div class="hero" id="top">
 	<div class="container">
 		<h1>Аксессуары для <span class="c">Roblox</span><br>на заказ</h1>
 		<p class="sub">Меши для игр и аватаров: нимбы, визоры, наушники, рога — от идеи до готового .fbx за один день.</p>
