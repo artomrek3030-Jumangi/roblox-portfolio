@@ -147,6 +147,16 @@
 	.price-card li { font-size: 14px; color: var(--muted); padding: 5px 0 5px 22px; position: relative; }
 	.price-card li::before { content: "✓"; position: absolute; left: 0; color: var(--cyan); }
 	.note { color: var(--muted); font-size: 13px; margin-top: 16px; }
+	.promo {
+		margin: -16px 0 26px;
+		background: rgba(255,200,61,.07);
+		border: 1px dashed rgba(255,200,61,.45);
+		border-radius: 12px;
+		padding: 12px 18px;
+		color: var(--gold);
+		font-size: 14px;
+	}
+	.promo b { color: #fff; }
 
 	/* PROCESS */
 	.steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; }
@@ -360,10 +370,11 @@
 	<div class="container">
 		<h2><span class="num">02</span>Цены</h2>
 		<p class="sec-sub">Оплата после того, как увидишь превью-скриншоты. Правки до результата — включены.</p>
+		<div class="promo">🔥 Акция на запуск: простые аксессуары — <b>150 ₽</b> для первых трёх клиентов (взамен — отзыв и скрины заказа)</div>
 		<div class="prices">
 			<div class="price-card">
 				<h3>Простой аксессуар</h3>
-				<div class="amount">300–500 <small>₽</small></div>
+				<div class="amount">200–400 <small>₽</small></div>
 				<ul>
 					<li>Кольца, нимбы, рога, простые очки</li>
 					<li>1–2 части</li>
@@ -372,7 +383,7 @@
 			</div>
 			<div class="price-card mid">
 				<h3>Средний аксессуар</h3>
-				<div class="amount">600–1000 <small>₽</small></div>
+				<div class="amount">500–800 <small>₽</small></div>
 				<ul>
 					<li>Наушники, маски, визоры</li>
 					<li>Несколько частей и материалов</li>
@@ -381,7 +392,7 @@
 			</div>
 			<div class="price-card">
 				<h3>Сложный аксессуар</h3>
-				<div class="amount">1200–2000 <small>₽</small></div>
+				<div class="amount">1000–1500 <small>₽</small></div>
 				<ul>
 					<li>Детализированные модели</li>
 					<li>Много частей, кастомные цвета</li>
