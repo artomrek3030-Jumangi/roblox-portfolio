@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>artomrek — Аксессуары для Roblox на заказ</title>
+<meta name="description" content="Быстрое создание мешей-аксессуаров для Roblox: нимбы, очки-визоры, наушники. Готовый .fbx за 1 день.">
+<style>
+	:root {
+		--bg: #0b0e13;
+		--card: #141922;
+		--card2: #1a2130;
+		--text: #e8edf4;
+		--muted: #8a94a6;
+		--cyan: #00e5ff;
+		--gold: #ffc83d;
+		--border: #242d3d;
+	}
+	* { margin: 0; padding: 0; box-sizing: border-box; }
+	body {
+		background: var(--bg);
+		color: var(--text);
+		font-family: 'Segoe UI', system-ui, sans-serif;
+		line-height: 1.6;
+	}
+	.container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+
+	/* HERO */
+	.hero {
+		padding: 90px 0 60px;
+		text-align: center;
+		background: radial-gradient(ellipse at 50% -20%, rgba(0,229,255,.13), transparent 60%);
+	}
+	.hero h1 { font-size: 42px; font-weight: 800; letter-spacing: -1px; }
+	.hero h1 .c { color: var(--cyan); }
+	.hero p.sub { color: var(--muted); font-size: 18px; margin-top: 14px; max-width: 560px; margin-left: auto; margin-right: auto; }
+	.badges { margin-top: 28px; display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+	.badge {
+		border: 1px solid var(--border);
+		background: var(--card);
+		border-radius: 999px;
+		padding: 6px 16px;
+		font-size: 13px;
+		color: var(--muted);
+	}
+	.badge b { color: var(--text); font-weight: 600; }
+
+	/* SECTIONS */
+	section { padding: 50px 0; }
+	h2 { font-size: 28px; margin-bottom: 8px; }
+	h2 .num { color: var(--cyan); font-size: 16px; vertical-align: middle; margin-right: 8px; }
+	.sec-sub { color: var(--muted); margin-bottom: 30px; }
+
+	/* WORKS */
+	.work {
+		background: var(--card);
+		border: 1px solid var(--border);
+		border-radius: 16px;
+		overflow: hidden;
+		margin-bottom: 28px;
+	}
+	.work .gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; }
+	.work .gallery img {
+		width: 100%;
+		aspect-ratio: 16/10;
+		object-fit: cover;
+		border-radius: 10px;
+		background: var(--card2);
+		display: block;
+	}
+	.work .gallery img.single { grid-column: 1 / -1; aspect-ratio: 21/9; }
+	.work .info { padding: 20px 24px 24px; }
+	.work h3 { font-size: 21px; }
+	.work h3 .tag {
+		font-size: 11px;
+		font-weight: 600;
+		text-transform: uppercase;
+		letter-spacing: .5px;
+		border-radius: 6px;
+		padding: 3px 8px;
+		vertical-align: middle;
+		margin-left: 10px;
+	}
+	.tag.gold { background: rgba(255,200,61,.12); color: var(--gold); border: 1px solid rgba(255,200,61,.3); }
+	.tag.cyan { background: rgba(0,229,255,.10); color: var(--cyan); border: 1px solid rgba(0,229,255,.3); }
+	.work p.desc { color: var(--muted); margin-top: 8px; }
+	.specs { display: flex; gap: 22px; margin-top: 16px; flex-wrap: wrap; }
+	.spec { font-size: 13px; color: var(--muted); }
+	.spec b { display: block; color: var(--text); font-size: 15px; }
+
+	/* PRICING */
+	.prices { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+	.price-card {
+		background: var(--card);
+		border: 1px solid var(--border);
+		border-radius: 16px;
+		padding: 26px 24px;
+	}
+	.price-card.mid { border-color: rgba(0,229,255,.35); }
+	.price-card h3 { font-size: 16px; color: var(--muted); font-weight: 600; }
+	.price-card .amount { font-size: 30px; font-weight: 800; margin: 10px 0 14px; }
+	.price-card .amount small { font-size: 15px; color: var(--muted); font-weight: 400; }
+	.price-card ul { list-style: none; }
+	.price-card li { font-size: 14px; color: var(--muted); padding: 5px 0 5px 22px; position: relative; }
+	.price-card li::before { content: "✓"; position: absolute; left: 0; color: var(--cyan); }
+	.note { color: var(--muted); font-size: 13px; margin-top: 16px; }
+
+	/* PROCESS */
+	.steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; }
+	.step {
+		background: var(--card);
+		border: 1px solid var(--border);
+		border-radius: 14px;
+		padding: 20px 18px;
+	}
+	.step .n {
+		width: 30px; height: 30px;
+		border-radius: 8px;
+		background: rgba(0,229,255,.12);
+		color: var(--cyan);
+		font-weight: 700;
+		display: flex; align-items: center; justify-content: center;
+		margin-bottom: 12px;
+	}
+	.step h4 { font-size: 15px; margin-bottom: 4px; }
+	.step p { font-size: 13px; color: var(--muted); }
+
+	/* CONTACT */
+	.contact-box {
+		background: linear-gradient(135deg, rgba(0,229,255,.08), rgba(255,200,61,.06));
+		border: 1px solid var(--border);
+		border-radius: 18px;
+		padding: 40px 30px;
+		text-align: center;
+	}
+	.contact-box h2 { margin-bottom: 10px; }
+	.contact-box p { color: var(--muted); max-width: 520px; margin: 0 auto 24px; }
+	.contact-links { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+	.btn {
+		display: inline-block;
+		background: var(--cyan);
+		color: #052126;
+		font-weight: 700;
+		padding: 12px 30px;
+		border-radius: 12px;
+		text-decoration: none;
+		transition: transform .15s;
+	}
+	.btn:hover { transform: translateY(-2px); }
+	.btn.ghost { background: transparent; color: var(--cyan); border: 1px solid var(--cyan); }
+
+	footer { text-align: center; color: var(--muted); font-size: 13px; padding: 40px 0 50px; }
+
+	@media (max-width: 640px) {
+		.hero h1 { font-size: 30px; }
+		.work .gallery { grid-template-columns: 1fr; }
+	}
+</style>
+</head>
+<body>
+
+<div class="hero">
+	<div class="container">
+		<h1>Аксессуары для <span class="c">Roblox</span><br>на заказ</h1>
+		<p class="sub">Меши для игр и аватаров: нимбы, визоры, наушники, рога — от идеи до готового .fbx за один день.</p>
+		<div class="badges">
+			<div class="badge"><b>&lt;4000</b> треугольников</div>
+			<div class="badge"><b>UGC-ready</b> геометрия</div>
+			<div class="badge"><b>.fbx / .obj</b> на выходе</div>
+			<div class="badge"><b>24 часа</b> срок</div>
+		</div>
+	</div>
+</div>
+
+<section id="works">
+	<div class="container">
+		<h2><span class="num">01</span>Работы</h2>
+		<p class="sec-sub">Каждый меш проверяется на R15-риге с трёх ракурсов перед сдачей.</p>
+
+		<div class="work">
+			<div class="gallery">
+				<img src="assets/work-halo-1.jpg" alt="Неоновый нимб — вид сбоку">
+				<img src="assets/work-halo-2.jpg" alt="Неоновый нимб — вид сверху">
+			</div>
+			<div class="info">
+				<h3>Neon Halo <span class="tag gold">accessory · head</span></h3>
+				<p class="desc">Классический нимб с неоновым свечением. Чистый торус без лишней геометрии, центр полностью пустой — аватар проходит сквозь кольцо.</p>
+				<div class="specs">
+					<div class="spec"><b>&lt;1000</b> треугольников</div>
+					<div class="spec"><b>2.4 × 0.23</b> studs</div>
+					<div class="spec"><b>Neon</b> материал</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="work">
+			<div class="gallery">
+				<img src="assets/work-visor-1.jpg" alt="Кибер-визор — вид спереди">
+				<img src="assets/work-visor-2.jpg" alt="Кибер-визор — три четверти">
+			</div>
+			<div class="info">
+				<h3>Cyber Visor <span class="tag cyan">accessory · face</span></h3>
+				<p class="desc">Визор в стиле трон: тёмная металлическая рамка-дуга вокруг головы и светящаяся линза. Две части — можно настраивать цвета раздельно.</p>
+				<div class="specs">
+					<div class="spec"><b>&lt;2000</b> треугольников</div>
+					<div class="spec"><b>2 части</b> frame + lens</div>
+					<div class="spec"><b>Metal + Neon</b> материалы</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="work">
+			<div class="gallery">
+				<img class="single" src="assets/work-set-1.jpg" alt="Полный сет на персонаже">
+			</div>
+			<div class="info">
+				<h3>Полный сет <span class="tag cyan">on avatar</span></h3>
+				<p class="desc">Как аксессуары сидят на R15-риге в игре. Совместимость аксессуаров проверяется до передачи файла заказчику.</p>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section id="pricing">
+	<div class="container">
+		<h2><span class="num">02</span>Цены</h2>
+		<p class="sec-sub">Оплата после того, как увидишь превью-скриншоты. Правки до результата — включены.</p>
+		<div class="prices">
+			<div class="price-card">
+				<h3>Простой аксессуар</h3>
+				<div class="amount">300–500 <small>₽</small></div>
+				<ul>
+					<li>Кольца, нимбы, рога, простые очки</li>
+					<li>1–2 части</li>
+					<li>Готов за несколько часов</li>
+				</ul>
+			</div>
+			<div class="price-card mid">
+				<h3>Средний аксессуар</h3>
+				<div class="amount">600–1000 <small>₽</small></div>
+				<ul>
+					<li>Наушники, маски, визоры</li>
+					<li>Несколько частей и материалов</li>
+					<li>Подгонка под твой риг</li>
+				</ul>
+			</div>
+			<div class="price-card">
+				<h3>Сложный аксессуар</h3>
+				<div class="amount">1200–2000 <small>₽</small></div>
+				<ul>
+					<li>Детализированные модели</li>
+					<li>Много частей, кастомные цвета</li>
+					<li>Приоритетная сдача</li>
+				</ul>
+			</div>
+		</div>
+		<p class="note">Формат выдачи: .fbx + инструкция по импорту в Roblox Studio. Текстуры и материалы настраиваются в Studio силами заказчика по моей шпаргалке — или за +200 ₽ сделаю полный сетап.</p>
+	</div>
+</section>
+
+<section id="process">
+	<div class="container">
+		<h2><span class="num">03</span>Как заказать</h2>
+		<p class="sec-sub">Весь процесс — в переписке, без созвонов.</p>
+		<div class="steps">
+			<div class="step"><div class="n">1</div><h4>ТЗ</h4><p>Пишешь, что нужно: референс-картинка или просто описание словами.</p></div>
+			<div class="step"><div class="n">2</div><h4>Превью</h4><p>В тот же день получаешь скриншоты меша на аватаре с трёх ракурсов.</p></div>
+			<div class="step"><div class="n">3</div><h4>Правки</h4><p>Говоришь, что поменять: размер, цвет, пропорции. Правишь до результата.</p></div>
+			<div class="step"><div class="n">4</div><h4>Файл</h4><p>После оплаты получаешь .fbx и инструкцию по импорту в Studio.</p></div>
+		</div>
+	</div>
+</section>
+
+<section id="contact">
+	<div class="container">
+		<div class="contact-box">
+			<h2>Готов обсудить заказ</h2>
+			<p>Напиши в любое время — отвечу быстро. Если бюджета нет, тоже пиши: иногда беру заказы за экспу и отзыв в портфолио.</p>
+			<div class="contact-links">
+				<a class="btn" href="https://t.me/USERNAME">Написать в Telegram</a>
+				<a class="btn ghost" href="mailto:EMAIL@example.com">Email</a>
+			</div>
+		</div>
+	</div>
+</section>
+
+<footer>© 2026 artomrek · Roblox Studio + AI-пайплайн · меши < 4000 tris</footer>
+
+</body>
+</html>
