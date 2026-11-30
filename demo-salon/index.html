@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Маникюр от Анастасии — Омск</title>
+<style>
+	:root {
+		--bg: #FAF6F2;
+		--card: #FFFFFF;
+		--text: #4A3B3B;
+		--muted: #9C8A8A;
+		--accent: #B76E79;
+		--accent2: #D9A5AD;
+		--gold: #C9A227;
+		--border: #EBDDE2;
+	}
+	* { margin: 0; padding: 0; box-sizing: border-box; }
+	body {
+		background: var(--bg);
+		color: var(--text);
+		font-family: Georgia, 'Times New Roman', serif;
+		line-height: 1.65;
+	}
+	.wrap { max-width: 900px; margin: 0 auto; padding: 0 18px; }
+	.sans { font-family: 'Segoe UI', system-ui, sans-serif; }
+
+	/* HERO */
+	.hero {
+		text-align: center;
+		padding: 70px 18px 55px;
+		background: linear-gradient(160deg, #FFF9F5 0%, #F7ECEB 100%);
+	}
+	.hero h1 {
+		font-size: 40px; font-weight: normal; letter-spacing: 1px;
+	}
+	.hero h1 b { color: var(--accent); font-weight: normal; }
+	.hero .tag {
+		font-family: 'Segoe UI', system-ui, sans-serif;
+		color: var(--muted); font-size: 15px; margin-top: 12px;
+	}
+	.hero .line { width: 60px; height: 2px; background: var(--gold); margin: 22px auto; }
+	.hero .city { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 13px; color: var(--muted); letter-spacing: 2px; text-transform: uppercase; }
+
+	/* SECTIONS */
+	section { padding: 46px 0; }
+	h2 { font-size: 28px; font-weight: normal; text-align: center; margin-bottom: 6px; }
+	h2::after { content: ""; display: block; width: 50px; height: 2px; background: var(--gold); margin: 12px auto 0; }
+	.sub { text-align: center; color: var(--muted); font-family: 'Segoe UI', system-ui, sans-serif; font-size: 14px; margin-bottom: 28px; }
+
+	/* PRICES */
+	.prices { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+	.price {
+		background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+		padding: 22px 20px; text-align: center;
+	}
+	.price .name { font-size: 17px; }
+	.price .cost { font-size: 26px; color: var(--accent); margin-top: 8px; font-family: 'Segoe UI', system-ui, sans-serif; }
+	.price .dur { font-size: 12px; color: var(--muted); margin-top: 4px; font-family: 'Segoe UI', system-ui, sans-serif; }
+
+	/* GALLERY */
+	.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+	.ph { aspect-ratio: 3/4; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: #fff; font-family: 'Segoe UI', sans-serif; font-size: 13px; }
+	.g1 { background: linear-gradient(145deg, #E8B4B8, #C97B84); }
+	.g2 { background: linear-gradient(145deg, #D9A5AD, #B76E79); }
+	.g3 { background: linear-gradient(145deg, #F3D1D4, #E0AEB4); }
+	.g4 { background: linear-gradient(145deg, #C98F98, #A65E68); }
+
+	/* ABOUT */
+	.about {
+		background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+		padding: 30px; text-align: center; max-width: 640px; margin: 0 auto;
+	}
+	.about p { margin-top: 10px; }
+
+	/* CONTACT */
+	.contact {
+		background: linear-gradient(160deg, #4A3B3B, #6B5353);
+		color: #FFF7F2; border-radius: 18px; padding: 38px 26px; text-align: center;
+	}
+	.contact h2 { color: #FFF7F2; }
+	.contact h2::after { background: var(--gold); }
+	.contact p { color: #E8D9D5; font-family: 'Segoe UI', sans-serif; font-size: 14px; margin-bottom: 20px; }
+	.btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+	.btn {
+		display: inline-flex; align-items: center; gap: 8px;
+		padding: 13px 28px; border-radius: 12px; text-decoration: none;
+		font-family: 'Segoe UI', sans-serif; font-weight: 700; font-size: 15px;
+		transition: transform .15s;
+	}
+	.btn:hover { transform: translateY(-2px); }
+	.btn-wa { background: #25D366; color: #fff; }
+	.btn-tg { background: #229ED9; color: #fff; }
+	.contact .sched { margin-top: 20px; font-size: 13.5px; color: #D8C4BF; font-family: 'Segoe UI', sans-serif; }
+	.contact .sched b { color: #FFF7F2; }
+
+	footer { text-align: center; padding: 34px 0 44px; font-family: 'Segoe UI', sans-serif; font-size: 12.5px; color: var(--muted); }
+	footer a { color: var(--accent); text-decoration: none; }
+
+	@media (max-width: 640px) { .hero h1 { font-size: 30px; } section { padding: 34px 0; } }
+</style>
+</head>
+<body>
+
+<div class="hero">
+	<div class="city">Омск · Центральный район</div>
+	<h1>Маникюр<br>от <b>Анастасии</b></h1>
+	<p class="tag">Красота в каждой детали. Стерильно. Деликатно. Надолго.</p>
+	<div class="line"></div>
+</div>
+
+<section>
+	<div class="wrap">
+		<h2>Услуги и цены</h2>
+		<p class="sub sans">Стерильные инструменты одноразового вскрытия · премиальные материалы</p>
+		<div class="prices">
+			<div class="price"><div class="name">Маникюр гель-лаком</div><div class="cost">1 200 ₽</div><div class="dur">1,5–2 часа</div></div>
+			<div class="price"><div class="name">Наращивание</div><div class="cost">2 500 ₽</div><div class="dur">2,5–3 часа</div></div>
+			<div class="price"><div class="name">Дизайн ногтей</div><div class="cost">от 300 ₽</div><div class="dur">к любому покрытию</div></div>
+			<div class="price"><div class="name">Снятие покрытия</div><div class="cost">300 ₽</div><div class="dur">30 минут</div></div>
+		</div>
+	</div>
+</section>
+
+<section>
+	<div class="wrap">
+		<h2>Мои работы</h2>
+		<p class="sub sans">Больше фото — в моём профиле VK и Instagram</p>
+		<div class="gallery">
+			<div class="ph g1">Фото работы</div>
+			<div class="ph g2">Фото работы</div>
+			<div class="ph g3">Фото работы</div>
+			<div class="ph g4">Фото работы</div>
+		</div>
+	</div>
+</section>
+
+<section>
+	<div class="wrap">
+		<div class="about">
+			<h2>Обо мне</h2>
+			<p class="sans">Привет! Я Анастасия, занимаюсь ногтевым сервисом более 3 лет.</p>
+			<p class="sans">Работаю на премиальных материалах, инструменты проходят полный цикл стерилизации.
+			Люблю аккуратный классический маникюр и нежные дизайны — но с френчем и ярким покрытием тоже дружу 😊</p>
+			<p class="sans">Записывайся заранее — обычно занята на неделю вперёд.</p>
+		</div>
+	</div>
+</section>
+
+<section>
+	<div class="wrap">
+		<div class="contact">
+			<h2>Записаться</h2>
+			<p>Напиши мне в удобный мессенджер — отвечу в течение часа</p>
+			<div class="btns">
+				<a class="btn btn-wa" href="https://wa.me/79000000000">WhatsApp</a>
+				<a class="btn btn-tg" href="https://t.me/Temochkann">Telegram</a>
+			</div>
+			<div class="sched">📍 Омск, Центральный район (на дому)<br><b>Ежедневно 10:00–20:00</b></div>
+		</div>
+	</div>
+</section>
+
+<footer>
+	© Маникюр от Анастасии, Омск<br>
+	Сайт сделан: <a href="https://t.me/jumangi_services_bot">Jumangi · сайты-визитки от 1500 ₽</a>
+</footer>
+
+</body>
+</html>
